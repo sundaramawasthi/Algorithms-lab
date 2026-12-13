@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="392" viewBox="0 0 900 392" role="img" aria-label="Sample program runs">
+<rect width="900" height="392" rx="12" fill="#0d1117"/><rect width="900" height="36" rx="12" fill="#161b22"/><rect y="24" width="900" height="12" fill="#161b22"/>
+<circle cx="24" cy="18" r="6" fill="#ff5f56"/><circle cx="46" cy="18" r="6" fill="#ffbd2e"/><circle cx="68" cy="18" r="6" fill="#27c93f"/>
+<text x="450" y="23" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e" text-anchor="middle">sample runs</text>
+<text x="28" y="70" font-family="Consolas, Menlo, monospace" font-size="16" fill="#7ee787" xml:space="preserve">$ python3 exp05_merge_sort.py</text>
+<text x="28" y="94" font-family="Consolas, Menlo, monospace" font-size="16" fill="#c9d1d9" xml:space="preserve">Enter elements: 5 3 9 1 3 0</text>
+<text x="28" y="118" font-family="Consolas, Menlo, monospace" font-size="16" fill="#79c0ff" xml:space="preserve">Sorted array merge sort: [0, 1, 3, 3, 5, 9]</text>
+<text x="28" y="166" font-family="Consolas, Menlo, monospace" font-size="16" fill="#7ee787" xml:space="preserve">$ python3 exp15_longest_common_subsequence.py</text>
+<text x="28" y="190" font-family="Consolas, Menlo, monospace" font-size="16" fill="#c9d1d9" xml:space="preserve">Enter first string X: AGGTAB</text>
+<text x="28" y="214" font-family="Consolas, Menlo, monospace" font-size="16" fill="#c9d1d9" xml:space="preserve">Enter second string Y: GXTXAYB</text>
+<text x="28" y="238" font-family="Consolas, Menlo, monospace" font-size="16" fill="#79c0ff" xml:space="preserve">Length of LCS = 4</text>
+<text x="28" y="262" font-family="Consolas, Menlo, monospace" font-size="16" fill="#79c0ff" xml:space="preserve">LCS = GTAB</text>
+<text x="28" y="310" font-family="Consolas, Menlo, monospace" font-size="16" fill="#7ee787" xml:space="preserve">$ python3 exp16_matrix_chain_multiplication.py</text>
+<text x="28" y="334" font-family="Consolas, Menlo, monospace" font-size="16" fill="#79c0ff" xml:space="preserve">Minimum number of multiplications = 88</text>
+<text x="28" y="358" font-family="Consolas, Menlo, monospace" font-size="16" fill="#79c0ff" xml:space="preserve">Optimal parenthesization: (A1(A2A3))</text>
+</svg>
